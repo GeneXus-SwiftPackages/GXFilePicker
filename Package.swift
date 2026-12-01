@@ -10,7 +10,7 @@ let package = Package(
 			targets: ["GXFilePickerWrapper"])
 	],
 	dependencies: [
-		.package(url: "https://github.com/GeneXus-SwiftPackages/GXCoreUI.git", exact: "5.0.0")
+		.package(url: "https://github.com/GeneXus-SwiftPackages/GXCoreUI.git", exact: "5.0.4")
 	],
 	targets: [
 		.target(name: "GXFilePickerWrapper",
@@ -21,8 +21,8 @@ let package = Package(
 				path: "Sources"),
 		.binaryTarget(
 			name: "GXFilePicker",
-			url: "https://pkgs.genexus.dev/iOS/releases/GXFilePicker-5.0.0.xcframework.zip",
-			checksum: "0b564b04f8b28eb4c71ca226c49a86b138325c2bfd69ef328083828abef21cef"
+			url: "https://pkgs.genexus.dev/iOS/releases/GXFilePicker-5.0.4.xcframework.zip",
+			checksum: "45e5196e659093a825d9983108366bbe8284afb05269899b1c5af4025b4bd55a"
 		)
 	]
 )
